@@ -22,15 +22,14 @@
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(body-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(body-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Noto Serif TC";src:url(hanzi.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1a16);--ink:light-dark(#14231e,#edf3ef);--soft:light-dark(#465a52,#b3c4bb);--line:light-dark(#cfdad4,#2d443b);--jade:light-dark(#14614c,#86cbb0);--deep:#0c2a23;--gold:#e7b95f;--btn:#e7b95f;--serif:"Source Serif 4",Georgia,serif;--sans:"Atkinson Hyperlegible Next",system-ui,sans-serif;--gut:max(5vw,20px);--edge:max(var(--gut),calc(50vw - 27rem))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#fff,#0d1a16);--ink:light-dark(#14231e,#edf3ef);--soft:light-dark(#465a52,#b3c4bb);--line:light-dark(#cfdad4,#2d443b);--jade:light-dark(#14614c,#86cbb0);--deep:#0c2a23;--gold:#e7b95f;--btn:#e7b95f;--serif:"Source Serif 4",Georgia,serif;--sans:"Atkinson Hyperlegible Next",system-ui,sans-serif;--gut:max(5vw,20px);--edge:max(var(--gut),calc(50vw - 27rem))}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:0.76rem;-webkit-text-size-adjust:100%;font-size:clamp(23px,15.4px + .56vw,32px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--sans);overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}ul{padding:0;list-style:none}
 p,blockquote,figcaption,li{text-wrap:pretty}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.07;letter-spacing:-.015em;text-wrap:balance}
 h2{font-size:clamp(1.6rem,4.2vw,2.5rem)}h3{font-size:1.2rem;letter-spacing:0}
 p{max-width:54ch}a{color:var(--jade);text-underline-offset:.2em}
-.band{padding:clamp(2.74rem,9vw,5.7rem) var(--gut)}.in{max-width:54rem;margin-inline:auto}
+.band{padding:clamp(2.4rem,5.5vw,4.2rem) var(--gut)}.in{max-width:54rem;margin-inline:auto}
 .btn{display:inline-block;background:var(--btn);color:#1b1507;font:700 1rem/1.3 var(--sans);text-decoration:none;border:0;border-radius:4px;padding:0.72rem 1.29rem;cursor:pointer}.btn:hover{background:#f4cd7e}
 :is(a,button,input,select,summary):focus-visible{outline:3px solid #f0a83a;outline-offset:3px}
 .soft{color:var(--soft)}
@@ -72,7 +71,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3.6rem);line-height:1.01}
 <style>
 #tuesday{background:light-dark(#f3efe4,#14241e)}
 .tue{display:grid;gap:1.37rem}.tue p{font-size:1.05rem}.tue p+p{margin-top:0.76rem}.tue .last{font:600 1.3rem/1.3 var(--serif);margin-top:1.22rem}
-@media(min-width:860px){.tue{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:3.8rem;align-items:start}}
+@media(min-width:860px){.tue{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:3.04rem;align-items:start}}
 </style>
 <section class="band" id="tuesday"><div class="in tue">
   <h2>A normal Tuesday</h2>
@@ -92,7 +91,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3.6rem);line-height:1.01}
 .vox summary{color:var(--jade);width:fit-content}.vox details{margin-top:0.38rem}.vox details p{color:var(--ink);margin-top:0.23rem}#who .tell{margin-top:1.14rem;font-size:1.05rem}#who .tell p+p{margin-top:0.61rem}
 #who{background:light-dark(#eef3f0,#12251f)}
 .me{display:grid;gap:1.22rem}.me blockquote{font:500 clamp(1.3rem,3.2vw,1.9rem)/1.25 var(--serif);max-width:32ch;text-wrap:balance}.me img{width:min(62vw,11.4rem);height:auto;align-self:start;border:1px solid var(--line);box-shadow:0 18px 44px #0b211b2e}
-@media(min-width:960px){.me{grid-template-columns:auto minmax(0,1fr);gap:3.04rem;align-items:center}.me img{width:13.68rem}}
+@media(min-width:960px){.me{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:3.04rem;align-items:start}.me img{width:100%;max-width:17rem}}
 </style>
 <section class="band" id="who"><div class="in me">
   <img src="zachary.jpg" alt="Zachary Lui, smiling, in a dark suit and red tie" width="400" height="525">
@@ -119,7 +118,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3.6rem);line-height:1.01}
 .done{display:grid;gap:1.29rem;margin-top:1.82rem}.done li{border-top:1px solid var(--line);padding-top:0.84rem}.done p{margin-top:.4rem;color:var(--soft)}
 .scr{display:grid;gap:1.2rem;max-width:17rem;margin-inline:auto}
 .ph{border-radius:26px;background:#fff;color:#1a2a24;overflow:hidden;border:7px solid #10211b;box-shadow:0 26px 50px #0b211b40;font-size:1rem;line-height:1.3}
-.ph .im{height:118px;background:url(ridge.jpg) 18% 60%/cover}.ph:nth-child(2) .im{height:150px;background-position:78% 50%}
+.ph .im{height:118px;background:url("https://images.unsplash.com/photo-1644643505772-c209c1a3de67?auto=format&fit=crop&crop=focalpoint&fp-x=.73&fp-y=.5&fp-z=1.3&w=700&h=400&q=75") 50% 40%/cover}.ph:nth-child(2) .im{height:150px;background:url("https://images.unsplash.com/photo-1696194145121-cea73bc17827?auto=format&fit=crop&crop=center&w=700&h=400&q=75") 60% 50%/cover}
 .ph .tx{padding:.7rem .75rem .9rem}.ph b{display:block;font:600 1.15rem/1.12 var(--serif)}.ph small{display:block;font-size:1rem;color:#53665d;margin-top:.3rem}
 .ac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0;text-align:center;font-size:1rem}.ac i{font-style:normal;border:1px solid #bfd0c7;border-radius:16px;padding:5px 2px;color:#14614c}
 .ph dl{display:grid;gap:7px}.ph dt{font-weight:700}.ph .bk{display:block;background:#14614c;color:#fff;text-align:center;font-weight:700;border-radius:4px;padding:9px;margin:12px 0}
@@ -194,7 +193,7 @@ figcaption{text-wrap:balance;font-size:1rem;color:var(--soft);margin-top:0.76rem
 
 <style>
 .own{display:grid;gap:1.37rem}.own p{font-size:1.05rem}.own p+p{margin-top:0.76rem}
-@media(min-width:860px){.own{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3.8rem;align-items:start}}
+@media(min-width:860px){.own{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:3.04rem;align-items:start}}
 </style>
 <section class="band" id="own"><div class="in own">
   <h2>Leave whenever you like. Your website stays yours.</h2>
@@ -278,7 +277,7 @@ details{margin-top:0.76rem}summary{cursor:pointer;padding:0.38rem 0;color:var(--
 <section class="band" id="contact"><div class="in">
   <div>
     <h2>Tell us what's going on</h2>
-    <p>Zachary reads every note and answers it himself, by email or phone, in English. You'll hear back within two business days. Asking is free. If it's not in your budget, say so and we'll leave it there.</p>
+    <p>Zachary reads every note and answers it himself, by email or phone, in English. You'll hear back within two business days.</p>
     <p>Or write to <a href="mailto:hello@goldgourd.ca" style="overflow-wrap:anywhere">hello@<wbr>goldgourd.ca</a></p>
     <details id="pn"><summary>Privacy notice</summary><p>We collect what you type in the form. Zachary Lui and our form service, Web3Forms, can see it, and it may be stored outside Canada. We don't sell it or add you to a mailing list.</p><p>If we don't work together, we delete it after 12 months. To see, correct or delete your details sooner, write to us.</p></details>
   </div>
