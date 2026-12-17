@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample clinic site</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Lora:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#13202a);--ink:light-dark(#1c2b36,#eaf1f5);--soft:light-dark(#4b5f6c,#b4c6d1);--deep:#24495e;--pale:light-dark(#dce8ee,#1d3240);--line:light-dark(#c6d5dd,#35505f);--link:light-dark(#1f5673,#9fd0e8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}h1{font-size:clamp(2.1rem,6vw,3.3rem);font-weight:600}h2{font-size:1.6rem}h3{font-size:1.25rem}
+p{margin:.6rem 0 0;max-width:58ch}a{color:var(--link)}:focus-visible{outline:3px solid #d98a2b;outline-offset:3px}
+.g{padding-inline:max(5vw,18px)}.i{max-width:1100px;margin:auto}
+.note{background:#1d2b26;color:#fff;padding-block:.5rem;font-size:16px}.note a{color:#f0cf8a}
+header .i{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.2rem 1.6rem;padding-block:.8rem}header b{font:600 1.25rem Lora,serif}
+nav{display:flex;flex-wrap:wrap;gap:0 1.1rem}nav a{color:var(--ink);text-decoration:none;padding:.5rem 0}nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.35em}
+.b{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.3rem;border-radius:3px;margin-top:1.3rem}
+.top{background:var(--pale);position:relative;overflow:hidden}.top .i{padding-block:clamp(2.2rem,7vw,5rem)}.top h1,.top p,.top .b{position:relative}.top p{max-width:34ch}
+.top svg{position:absolute;right:-2%;top:0;height:100%;width:min(52%,560px);opacity:.9}
+@media(max-width:1000px){.top svg{opacity:.28;width:80%}}
+.pg{padding-block:clamp(2rem,5vw,3.6rem)}.pg .i:not(.c)>*+*{margin-top:1.4rem}
+.c{display:grid;gap:1.6rem}@media(min-width:760px){.c{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem}}
+.c>div{border-top:2px solid var(--line);padding-top:.9rem}.c p{color:var(--soft)}
+.row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.8rem 0}.row b{flex:none}
+footer{background:var(--deep);color:#fff;padding-block:1.8rem;margin-top:1rem}footer p{margin:.2rem 0}
+main>section[hidden]{display:none}
+.top h1{max-width:13ch}</style></head><body>
+<div class="note g"><div class="i">Sample site. The clinic, people, fees and address are invented. <a href="index.html">Back to Gold Gourd Marketing</a></div></div>
+<header class="g"><div class="i"><b>Willow Street Acupuncture</b><nav aria-label="Main"><a href="#home">Home</a><a href="#practitioner">Practitioner</a><a href="#services">Services</a><a href="#visit">First visit and fees</a><a href="#location">Location</a></nav></div></header>
+<main>
+<section id="p-home"><div class="top g"><svg viewBox="0 0 560 520" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" id="wil"></svg><div class="i"><h1>Acupuncture on Willow Street</h1><p>Maya Arden cooked on a restaurant line for eleven years before she picked up a needle. She knows what twelve hours on your feet feels like.</p><p>One room, Tuesday to Saturday, by appointment.</p><a class="b" href="#location">Book a visit</a></div></div>
+<div class="pg g"><div class="i c"><div><h3>One practitioner</h3><p>You see Maya Arden, R.Ac, at each visit. She trained for six years with her teacher, Mr. Ho.</p></div><div><h3>Time to talk</h3><p>First visits are 75 minutes. Follow-ups are 60.</p></div><div><h3>Easy to get to</h3><p>Ground floor, no stairs, with free parking behind the building.</p></div><div><h3>Receipts by email</h3><p>Sent the same day, with the registration number your insurer asks for.</p></div></div></div></section>
+<section id="p-practitioner" hidden><div class="pg g"><div class="i"><h1>Maya Arden, R.Ac</h1><p>Maya cooked on a restaurant line for eleven years. Then she trained for six with Mr. Ho, who ran a two-bed clinic behind his wife's bakery. For the first year he let her sweep the floor and watch. He never rushed anyone, and the whole place smelled like bread.</p><p>She opened her own clinic on Willow Street in 2019. She books one person at a time and keeps 15 minutes between visits, because that's how he did it.</p><p>At your first visit she asks about your health history, takes your pulse and looks at your tongue. She explains what she plans to do and asks before she starts.</p><p>She speaks English and French.</p></div></div></section>
+<section id="p-services" hidden><div class="pg g"><div class="i"><h1>Services</h1><div class="c"><div><h3>Acupuncture</h3><p>Thin, single-use needles placed at points on the body. You rest with them in for about 25 minutes.</p></div><div><h3>Cupping</h3><p>Glass cups held on the skin by suction. Round marks are common and can last several days.</p></div><div><h3>Tui na</h3><p>Hands-on Chinese bodywork, done through light clothing.</p></div><div><h3>Not sure which to book</h3><p>Choose a first visit. Maya will talk it through with you before anything begins.</p></div></div></div></div></section>
+<section id="p-visit" hidden><div class="pg g"><div class="i"><h1>First visit and fees</h1><div class="c"><div><h3>Before you come</h3><p>Eat something light. Wear loose clothing that rolls above the elbow and knee. Bring a list of your medications.</p></div><div><h3>When you arrive</h3><p>Come in by the blue door. The intake form is online, so there's no clipboard.</p></div></div><h2>Fees</h2><div><div class="row"><span>First visit with acupuncture, 75 minutes</span><b>$130</b></div><div class="row"><span>Acupuncture follow-up, 60 minutes</span><b>$95</b></div><div class="row"><span>Tui na, 60 minutes</span><b>$95</b></div><div class="row"><span>Cupping, 30 minutes</span><b>$60</b></div></div><p>Pay by debit, credit or e-transfer. Please give 24 hours' notice if you need to change a visit. A late cancellation is $50.</p></div></div></section>
+<section id="p-location" hidden><div class="pg g"><div class="i"><h1>Location and booking</h1><div class="c"><div><h3>Address</h3><p>14 Willow Street, Millbrook Falls, Ontario<br>Park behind the building, off Mill Lane.</p></div><div><h3>Hours</h3><p>Tuesday to Friday, 10 to 6<br>Saturday, 9 to 2</p></div><div><h3>Call</h3><p>519-555-0142</p></div><div><h3>Book online</h3><p>On a real site, this button opens the clinic's own booking page.</p><button class="b" type="button" id="bk" style="border:0;font:inherit;font-weight:600;cursor:pointer">Book a visit</button><p id="bm" role="status"></p></div></div></div></div></section>
+</main>
+<footer class="g"><div class="i"><p>Willow Street Acupuncture, 14 Willow Street, Millbrook Falls</p><p>Maya Arden, R.Ac</p></div></footer>
+<script>
+{
+let o='',s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+for(let k=0;k<11;k++){const x=70+k*47+r()*20,l=200+r()*270,b=(r()-.5)*50;o+=`<path d="M${x} -10Q${x+b} ${l*.5} ${x+b*.5} ${l}" fill="none" stroke="#4f6f63" stroke-width="2"/>`;
+for(let t=.08;t<1;t+=20/l){const u=1-t,px=u*u*x+2*u*t*(x+b)+t*t*(x+b*.5),py=u*u*-10+2*u*t*l*.5+t*t*l,d=(Math.round(t*l/20)%2?1:-1),a=d*(24+r()*18);o+=`<path transform="translate(${px.toFixed(1)} ${py.toFixed(1)}) rotate(${(-a).toFixed(0)})" d="M0 0q5 15 0 34q-5-19 0-34" fill="${r()>.5?'#5f8a78':'#86ab97'}"/>`}}
+document.getElementById('wil').innerHTML=o;
+const n=['home','practitioner','services','visit','location'],go=()=>{let h=location.hash.slice(1);if(!n.includes(h))h='home';for(const k of n)document.getElementById('p-'+k).hidden=k!==h;for(const a of document.querySelectorAll('nav a'))a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');scrollTo(0,0)};
+addEventListener('hashchange',go);go();
+document.getElementById('bk').onclick=()=>document.getElementById('bm').textContent='This is a sample, so nothing was booked.';
+}
+</script></body></html>
