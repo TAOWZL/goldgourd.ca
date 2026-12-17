@@ -279,7 +279,7 @@ details{margin-top:0.76rem}summary{cursor:pointer;padding:0.38rem 0;color:var(--
     <h2>Tell us what's going on</h2>
     <p>Zachary reads every note and answers it himself, by email or phone, in English. You'll hear back within two business days.</p>
     <p>Or write to <a href="mailto:hello@goldgourd.ca" style="overflow-wrap:anywhere">hello@<wbr>goldgourd.ca</a></p>
-    <details id="pn"><summary>Privacy notice</summary><p>The form writes an email for you to send from your own email app. Zachary Lui reads it, and Google hosts our mailbox, so it may be stored outside Canada. We don't sell it or add you to a mailing list. Some photos on this site load from Unsplash.</p><p>If we don't work together, we delete it after 12 months. To see, correct or delete your details sooner, write to us.</p></details>
+    <details id="pn"><summary>Privacy notice</summary><p>What you type in the form reaches Zachary Lui by email. Web3Forms delivers it and Google hosts our mailbox, so it may be stored outside Canada. Web3Forms deletes its copy after 3 months. We don't sell it or add you to a mailing list. Some photos on this site load from Unsplash.</p><p>If we don't work together, we delete ours after 12 months. To see, correct or delete your details sooner, write to us.</p></details>
   </div>
   <form id="ask" novalidate><p class="w">We work with clinics outside the City of Toronto.</p>
     <div class="w"><label for="what">What's happening at your clinic</label><select class="f" id="what" name="What's happening" required><option value="">Choose one</option><option>Adding a service</option><option>A new practitioner is joining</option><option>Moving or adding a location</option><option>Opening a new clinic</option><option>People can't find us</option><option>Something else</option></select></div>
@@ -308,7 +308,7 @@ details{margin-top:0.76rem}summary{cursor:pointer;padding:0.38rem 0;color:var(--
 <script>
 {
   // Web3Forms form ID (public, tied to the inbox that gets the enquiries). While it is empty, the form hands the note to the visitor's email app.
-  const FORM_ID = '';
+  const FORM_ID = '595c4fb1-e33e-4f71-a348-f15b4de60dfc';
   const form = document.getElementById('ask'), msg = document.getElementById('msg'), send = form.querySelector('[type=submit]');
   if (!FORM_ID) send.textContent = 'Write the email';
   const show = (text, details) => {
