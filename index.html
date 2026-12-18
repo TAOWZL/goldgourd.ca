@@ -36,6 +36,8 @@ p{max-width:54ch}a{color:var(--jade);text-underline-offset:.2em}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .duo{display:grid;gap:1.1rem}.duo>div>:first-child{margin-top:0}
 @media(min-width:900px){.duo{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:3rem;align-items:start}}
+@media(max-width:480px){#price .rows li{grid-template-columns:1fr}#price .rows strong{margin-bottom:.2rem}#story blockquote{max-width:none}}
+.nb{white-space:nowrap}
 @media(max-width:600px){.band{padding-block:2.1rem}.top{padding-block:.6rem .2rem}.top nav a{padding:.3rem 0}.say{padding-top:.9rem}.say p{margin-top:.9rem}}
 </style>
 </head>
@@ -86,7 +88,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3.6rem);line-height:1.01}
       <ul><li>Wrong hours or address on Google</li><li>A booking button that goes nowhere</li><li>A phone number people can't tap</li><li>A service you offer that nobody can find</li></ul>
       <p class="t">$339 with HST in Ontario, paid before the call.</p><a class="btn" href="#contact" data-want="One working hour, $300">Ask for an hour</a></div>
     <div class="card b"><h3>Hand it over</h3><p class="amt">$900</p><p>One launch month. Three calls with you, about three hours of your time. We do the rest.</p>
-      <ul><li>One web page, written and built</li><li>Your Google profile fixed, with two posts</li><li>A booking link, tested on a phone</li><li>Voice memos between calls, answered within two business days</li><li>A one-page report and a three-month plan</li></ul>
+      <ul><li>One web page, written and built</li><li>Your Google profile fixed, with two posts</li><li>A booking link, tested on a phone</li><li>Voice memos between calls, answered within two business days</li><li>A <span class="nb">one-page</span> report and a <span class="nb">three-month</span> plan</li></ul>
       <p class="t">$1,017 with HST in Ontario. Half to book, half on the second call, after you've seen your page.</p><a class="btn" href="#contact" data-want="Launch month, $900">Ask for a month</a></div>
   </div>
   <p class="see">If a few things are broken, start with the hour. If the whole page needs writing, take the month. <a href="example.html">See what a month covers</a>, using a clinic we made up.</p>
@@ -100,7 +102,7 @@ h1{font-size:clamp(1.9rem,5.2vw,3.6rem);line-height:1.01}
     <p>Prices are in Canadian dollars, before sales tax.</p></details></div></div>
   <div class="duo sub"><h3>After a launch month, keep us on or stop there</h3><div>
     <ul class="rows">
-      <li><b>Keep it going</b><strong>$395 <small>a month</small></strong><p>One call, one hour of our work, a voice memo check-in and a one-page report.</p></li>
+      <li><b>Keep it going</b><strong>$395 <small>a month</small></strong><p>One call, one hour of our work, a voice memo <span class="nb">check-in</span> and a <span class="nb">one-page</span> report.</p></li>
     </ul><p class="soft" style="margin-top:.8rem">Month to month. Stop any month.</p></div></div>
 </div></section>
 
@@ -216,7 +218,7 @@ details{margin-top:0.76rem}summary{cursor:pointer;padding:0.38rem 0;color:var(--
 <style>footer{padding-block:1.98rem!important}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;align-items:center}footer .soft{flex-basis:100%;max-width:none}.fl{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem}</style>
 <footer class="band"><div class="in">
   <a class="mark" href="#top"><img src="logo.webp" alt="" width="107" height="200"><span>Gold Gourd Marketing</span></a>
-  <p class="fl"><a href="#price">Prices</a><a href="example.html">Made-up example</a><a href="#contact">Contact</a></p>
+  <p class="fl"><a href="#price">Prices</a><a href="example.html">Example</a><a href="#contact">Contact</a></p>
   <p class="soft">Gold Gourd Marketing is a marketing and website service. It does not provide acupuncture or health care.</p>
 </div></footer>
 
